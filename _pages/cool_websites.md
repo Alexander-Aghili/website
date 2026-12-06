@@ -32,7 +32,8 @@ nav_order: 4
     z-index: 2;
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-end;
+    justify-content: flex-start;
+    margin-left: auto;
     gap: 0.5rem;
   }
   .cw-visit {

@@ -41,4 +41,6 @@ what we have here on Earth, this pale blue dot, nearly invisible to the rest of 
 
 {% include figure.liquid loading="eager" path="assets/img/cool_websites/space_telescopes/potm2208a.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="The heart of the Phantom Galaxy (M74) as seen by Webb. Credit: ESA/Webb, NASA &amp; CSA, J. Lee and the PHANGS-JWST Team" %}
 
+{% include figure.liquid loading="eager" path="assets/img/cool_websites/space_telescopes/PIA26276.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="The full Andromeda Galaxy (M31) in infrared from the Spitzer Space Telescope. Credit: NASA/JPL-Caltech" %}
+
 {% include figure.liquid loading="eager" path="assets/img/cool_websites/space_telescopes/heic1502a.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="The Andromeda Galaxy (M31) in Hubble's PHAT survey. Credit: NASA, ESA, J. Dalcanton, B. F. Williams, L. C. Johnson (University of Washington), the PHAT team, and R. Gendler" %}
