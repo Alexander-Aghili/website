@@ -22,4 +22,4 @@ A published Behler–Parrinello potential was too slow for the task, so I distil
 
 The simulations show that averaging fails. Mixtures of fast and slow ions remove up to about twice as much silicon as predicted, because slow ions become effective etchants on a surface that fast ions keep fluorinated and open. The surface carries this memory in its carbon content, and a one-variable model that tracks it predicts most held-out arrival sequences. Coupled-cluster calculations trace the potential's low-energy over-etch to how easily it releases surface carbon, so the computed synergy is probably an overestimate, but a synergy is also seen in two-peak plasma experiments.
 
-*Cover image shows a fluorocarbon ion impact on SiO₂ from the simulations, with fragments leaving the surface (Si tan, O red, F green).*
+_Cover image shows a fluorocarbon ion impact on SiO₂ from the simulations, with fragments leaving the surface (Si tan, O red, F green)._
