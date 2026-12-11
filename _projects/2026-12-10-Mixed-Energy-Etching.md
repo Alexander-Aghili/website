@@ -3,9 +3,9 @@ layout: page
 title: "Mixed-Energy Etching of SiO₂ with an Equivariant MLIP"
 description: "Molecular dynamics of fast and slow fluorocarbon ions etching glass, run with a neural-network potential distilled into a fast equivariant model. Mixtures of ion energies etch up to about twice as fast as averaging predicts."
 date: 2026-12-10
-importance: 0
+importance: -1
 category: Computer Science and Mathematics Projects
-img: assets/img/Thumbnails/ThumbnailEtching.png
+img: assets/img/Thumbnails/ThumbnailEtching.jpg
 redirect: ../assets/pdf/Mixed_Energy_Etching/Mixed_Energy_Etching_Report.pdf
 external_links:
   - label: "Main Report"
@@ -22,4 +22,4 @@ A published Behler–Parrinello potential was too slow for the task, so I distil
 
 The simulations show that averaging fails. Mixtures of fast and slow ions remove up to about twice as much silicon as predicted, because slow ions become effective etchants on a surface that fast ions keep fluorinated and open. The surface carries this memory in its carbon content, and a one-variable model that tracks it predicts most held-out arrival sequences. Coupled-cluster calculations trace the potential's low-energy over-etch to how easily it releases surface carbon, so the computed synergy is probably an overestimate, but a synergy is also seen in two-peak plasma experiments.
 
-_Cover image shows a fluorocarbon ion impact on SiO₂ from the simulations, with fragments leaving the surface (Si tan, O red, F green)._
+_Cover image shows the top of the 4×4 nm SiO₂ surface after mixtures with 10, 25 and 50% fast ions and after slow ions alone, where a carbon film (black) has closed over the surface (Si tan, O red, F green)._
