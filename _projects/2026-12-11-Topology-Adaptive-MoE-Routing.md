@@ -12,6 +12,8 @@ external_links:
     url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Report.pdf
   - label: "Slides (PDF)"
     url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Slides.pdf
+  - label: "Slides (PPTX)"
+    url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Slides.pptx
   - label: "Code"
     url: https://github.com/lbyng/TAMR
 ---
