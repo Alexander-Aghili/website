@@ -6,14 +6,14 @@ date: 2026-12-11
 importance: -2
 category: Computer Science and Mathematics Projects
 img: assets/img/Thumbnails/ThumbnailMoERouting.jpg
-redirect: ../assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Report.pdf
+redirect: ../assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Paper.pdf
 external_links:
   - label: "Main Report"
-    url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Report.pdf
+    url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Paper.pdf
   - label: "Slides (PDF)"
-    url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Slides.pdf
+    url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Presentation.pdf
   - label: "Slides (PPTX)"
-    url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Slides.pptx
+    url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Presentation.pptx
 ---
 
 This was a team project for Computing at Scale, a graduate course at Harvard taught by H.T. Kung, with Linus Habetha, Ola Tangen Kulseng and Boyang Li. Large mixture-of-experts models are served with expert parallelism, and in every layer each GPU sends its tokens to the GPUs that hold their chosen experts. Links inside a server are roughly ten times faster than links between servers, but a pretrained router ignores this and spreads each GPU's traffic evenly, so half or more of it crosses the slow links.
