@@ -14,8 +14,6 @@ external_links:
     url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Slides.pdf
   - label: "Slides (PPTX)"
     url: assets/pdf/Topology_Adaptive_MoE_Routing/Topology_Adaptive_MoE_Routing_Slides.pptx
-  - label: "Code"
-    url: https://github.com/lbyng/TAMR
 ---
 
 This was a team project for Computing at Scale, a graduate course at Harvard taught by H.T. Kung, with Linus Habetha, Ola Tangen Kulseng and Boyang Li. Large mixture-of-experts models are served with expert parallelism, and in every layer each GPU sends its tokens to the GPUs that hold their chosen experts. Links inside a server are roughly ten times faster than links between servers, but a pretrained router ignores this and spreads each GPU's traffic evenly, so half or more of it crosses the slow links.
