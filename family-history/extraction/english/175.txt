@@ -1,0 +1,28 @@
+[photo]  image: pictures/175_photo.png
+
+THE MONUMENT TO ABRAHAM MARTIN DIT L'ÉCOSSAIS
+BASSE-VILLE [Lower Town], QUÉBEC
+
+[Text in the image]
+  " THIS MONUMENT "
+  RECALLS TO PASSERS BY
+  ABRAHAM MARTIN
+  CALLED "THE SCOT"
+  FIRST "KING'S PILOT"
+  ON THE St LAWRENCE
+  WHO TILLED THE LAND
+  ON THE ILLUSTRIOUS
+  PLAINS WHICH BEAR
+  HIS NAME
+  ERECTED BY THE
+  CANADIAN PACIFIC
+  RAILWAY
+  HH
+  JRS
+
+[Description] A framed halftone reproduction shows a tapering stone monument topped by a globe resting on a carved band of ornament. It stands on a broad, low square plinth in a grassy open field, with a dark band of land on the horizon under a pale sky. An English inscription is lettered on the front face, with a second, shorter inscription near the base and a small square monogram on the plinth. No hand-drawn coloured marking is visible.
+
+[Translator's notes]
+- "dit L'Écossais" is kept as part of the name. "dit" introduces a nickname or alternate surname, here meaning "called the Scot". The English inscription in the image gives it as "CALLED 'THE SCOT'".
+- The inscription in the image is already in English and is reproduced exactly as written.
+- "Basse-Ville" is the Lower Town district of Québec City.

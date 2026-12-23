@@ -1,0 +1,96 @@
+[map]  image: pictures/265_map.png
+
+[Text in the image]
+  STE-THÈCLE
+  S. TITE
+  R. S. MAURICE [St. Maurice River]
+  S: STANISLAS
+  S: CASIMIR
+  S: PROSPER
+  STE-ANNE-DE LA PÉRADE
+  ALMAVILLE
+  STE. GENEVIÈVE
+  BATISCAN
+  S: Maurice
+  CAP. DE LA MADELEINE
+  Champlain
+  S. BARNABÉ
+  TROIS-RIVIÈRES
+  S. RAYMOND
+  S. BASILE
+  PONT ROUGE
+  CAPSANTÉ
+  LES ÉCUREUILS
+  S. AUGUSTIN
+  CAP ROUGE
+  DESCHAMBAULT
+  PORTNEUF
+  NEUVILLE
+  ST. NICOLAS
+  S: ANTOINE
+  Les Grondines
+  Lotbinière
+  Ste. Croix
+  DESCHAILLONS
+  S: PIERRE-LES-BECQUETS
+  St. Gilles
+  Gentilly
+  BÉCANCOUR
+  Ste ANGÈLE de LAVAL
+  STE. GERTRUDE
+  S. GREGOIRE
+  POINTE-DU-LAC
+  Yamachiche
+  Lac Saint Pierre [Lake Saint Pierre]
+  NICOLET
+  ST CÉLESTIN
+  Ste. Monique
+  Baieville
+  St. ZÉPHIRIN
+  PIERREVILLE
+  R. S. FRANÇOIS [St. François River]
+  BON CONSEIL
+  Ste. CLOTILDE
+  St. Guillaume
+  DRUMMONDVILLE
+  L'AVENIR
+  Ste ANASTASIE
+  ST SYLVESTRE
+  LAURIERVILLE
+  PLESSISVILLE
+  Princeville
+  St NORBERT
+  S: Ferdinand
+  Cranberry
+  VICTORIAVILLE
+  ARTHABASKA
+  BLACK LAKE
+  Chesterville
+  WARWICK
+  HAM-NORD
+  DISRAË
+  DANVILLE
+  ASBESTOS
+  S: CAMILLE
+  RICHMOND
+  WINDSOR
+  Roxton-Falls
+  Valcourt
+  BROMPTONVILLE
+  EAST ANGUS
+  SHERBROOKE
+  Ste Cecile
+  GRANBY
+  Ste. Anne de Stuckley
+  WATERLOO
+  LENNOXVILLE
+  MAGOG
+  STANSTEAD
+  DUNHAM.
+
+[Description] A hand-drawn and hand-lettered map, in black ink within a ruled border, of part of Quebec running from the St. Lawrence River around Trois-Rivières and Portneuf south to Sherbrooke, Magog and Stanstead. Towns and parishes are marked with small circles, and rivers and lakes are drawn in outline, the larger ones filled with grey stippling. No hand-drawn coloured marking is visible; a brownish stain lies at the lower left edge, near the label read as Dunham.
+
+[Translator's notes]
+- The page has no caption; only the map labels were present.
+- All place-name labels are kept exactly as lettered, including the abbreviations "S.", "S:", "St." and "Ste." (Saint/Sainte) and spellings such as "DISRAË", "CAPSANTÉ" and "Stuckley".
+- "R." in "R. S. MAURICE" and "R. S. FRANÇOIS" stands for "Rivière" (river).

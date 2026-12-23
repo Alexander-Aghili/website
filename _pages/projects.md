@@ -5,7 +5,7 @@ permalink: /projects/
 description:
 nav: true
 nav_order: 3
-display_categories: [GIS, Computer Science and Mathematics Projects]
+display_categories: [GIS, Computer Science and Mathematics Projects, History]
 horizontal: true
 ---
 

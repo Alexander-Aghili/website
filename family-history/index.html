@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family history · the Dumas and Bennett books</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f4efe4;
+    font: 16px/1.55 Georgia, 'Times New Roman', serif; color: #2b2418; }
+  main { width: min(36rem, 92vw); background: #fffdf7; border: 1px solid #d9ccb2; border-radius: 10px;
+    padding: 2rem 2.2rem 1.6rem; box-shadow: 0 8px 30px rgba(60, 40, 10, .12); margin: 2rem 0; }
+  h1 { font-size: 1.5rem; font-weight: normal; margin: 0 0 .6rem; }
+  h2 { font: 600 .78rem system-ui, sans-serif; letter-spacing: .07em; text-transform: uppercase; color: #8b6f4e;
+    margin: 1.5rem 0 .5rem; }
+  p { margin: .3rem 0 .8rem; color: #4a3f2e; }
+  .main a.big { display: inline-block; margin: .2rem .5rem .4rem 0; padding: .5rem 1rem; border-radius: 6px;
+    background: #6b4f2a; color: #fff; text-decoration: none; }
+  .main a.big.alt { background: none; color: #6b4f2a; border: 1px solid #c9b897; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { padding: .3rem 0; border-bottom: 1px dotted #d9ccb2; }
+  li a { color: #6b4f2a; }
+  li span { color: #7a6c55; font-size: .88rem; }
+  .note { font-size: .85rem; color: #7a6c55; margin-top: 1.4rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Family history</h1>
+  <p>Two family books, read page by page and joined into one family tree. The Dumas genealogy was made by the
+    Institut Drouin around 1940 for Dr F. A. Dumas. The Bennett album is a handwritten family album with
+    pasted-in photographs, from Padstow in Cornwall to Quebec.</p>
+  <div class="main">
+    <a class="big" href="extraction/tree/tree.html">Open the family tree</a>
+    <a class="big alt" href="extraction/tree/tree.html?book=bennett#album-1">The Bennett album</a>
+  </div>
+
+  <h2>The Dumas book</h2>
+  <ul>
+    <li><a href="extraction/tree/tree.html?book=dumas">The tree from this book only</a></li>
+    <li><a href="extraction/book_en.pdf" target="_blank">English translation</a> <span>PDF</span></li>
+    <li><a href="ScannedBook.pdf" target="_blank">The book as scanned</a> <span>PDF, 345 pages</span></li>
+  </ul>
+
+  <h2>The Bennett album</h2>
+  <ul>
+    <li><a href="extraction/tree/tree.html?book=bennett">The tree from this album only</a></li>
+    <li><a href="extraction/bennett/book_en.pdf" target="_blank">English translation</a> <span>PDF, with the photographs</span></li>
+    <li><a href="Bennett.pdf" target="_blank">The album as scanned</a> <span>PDF, 45 pages</span></li>
+  </ul>
+
+  <h2>Everyone</h2>
+  <ul>
+    <li><a href="extraction/tree/tree_list.html">A plain list of every person</a> <span>with their sources</span></li>
+  </ul>
+
+  <p class="note">Every date and name links back to the page it came from. A question mark means the book doesn’t say,
+    or the writing couldn’t be read for certain. The colour versions of the album photographs were made by an AI model
+    and are labelled as such; the colours are guesses.</p>
+</main>
+<script>
+  // the old password version installed a service worker here; take it away
+  if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister()));
+</script>
+</body>
+</html>

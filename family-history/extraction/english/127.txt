@@ -1,0 +1,69 @@
+[map]  image: pictures/127_map.png
+
+[Text in the picture]
+  Fleuve Saint-Laurent [St. Lawrence River]
+  Ste Anne
+  Rivière du Moulin
+  CHICOUTIMI
+  Bagotville
+  Grande Baie
+  R. [Rivière] SAGUENAY
+  Sacré-Coeur
+  ANSE ST. JEAN
+  Petit Saguenay
+  Tadoussac
+  Les Escoumains
+  Ste Anne-de-Portneuf
+  Ste Flavie
+  Mont Joli
+  St. Joseph de Lepage
+  Ste LUCE
+  Pointe-au-Père
+  Rimouski
+  Bic
+  Lac au saumon
+  ST. Fabien
+  ST. SIMON
+  TROIS-PISTOLES
+  MATAPEDIA
+  St. Éloi
+  I. [Île] VERTE
+  Ile-Verte
+  St. Jean-de Dieu
+  CACOUNA
+  ST. ARSENE
+  St. Cyprien
+  RIVIÈRE DU LOUP
+  St. Antonin
+  N. D. [Notre-Dame] du Portage
+  Andréville
+  St. Alexandre
+  St. Louis-du Ha! Ha!
+  Ste Rose-du-Dégelé
+  Ste. Agnès
+  La Malbaie
+  Cap à l'Aigle
+  Pointe-au-Pic
+  St. Urbain
+  Les Eboulements
+  Baie-St. Paul
+  La Petite-Rivière
+  Kamouraska
+  ST. PASCAL
+  St. Denis
+  St. Philippe
+  St. Bruno
+  Mont Carmel
+  Rivière Ouelle
+  St. Pacôme
+  Ile aux Coudres
+  St [illegible] aux Coudres
+  Ste. Anne-de-la-Pocatière
+  St. Roch des Aulnets
+  Ste. Louise
+  St. Athanase
+
+[Description] A hand-lettered map of the lower St. Lawrence River region in Quebec, with the Saguenay River joining from the west. Towns and parishes on both shores are marked with small circles, and the waterways are shaded with a dotted grey tone. Dashed lines at the lower right appear to mark a boundary. No hand-drawn coloured marking is clearly visible; some lines and labels toward the upper right look brownish, which may be an effect of the ink or photograph.
+
+[Translator's notes]
+- The page has no separate caption beyond the [map] marker. All map labels are place names and are kept exactly as lettered on the map, including inconsistent capitals, abbreviations (St., Ste, Ste.) and missing accents or hyphens (e.g. "Ile-Verte", "ST. ARSENE", "Les Eboulements"). "St." = Saint and "Ste"/"Ste." = Sainte throughout.

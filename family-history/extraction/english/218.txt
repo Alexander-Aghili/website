@@ -1,0 +1,21 @@
+Generation 8, Family No 78
+
+Pierre Boyer  and Catherine Venet
+Married  France
+
+Husband
+  Baptized France
+  of St-Nicolas de La Rochelle.-
+  Buried France
+
+Wife
+  Baptized France
+  of St-Nicolas de La Rochelle
+  Buried France
+
+Child  Anne  see 7-39
+
+[Translator's notes]
+- The header line reads "and et": the printed English label "and" is followed by the handwritten French "et" (also "and"). It is rendered once to avoid "and and".
+- "St-Nicolas de La Rochelle" is kept as written because it is a place name, the parish of Saint-Nicolas in La Rochelle. Only the leading "de" ("from") is translated.
+- "see 7-39" refers to Anne's own family sheet, Generation 7, Family No 39.

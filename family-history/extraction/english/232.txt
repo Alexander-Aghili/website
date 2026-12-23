@@ -1,0 +1,15 @@
+[photo]  image: pictures/232_photo.png
+
+THE BUST OF OCTAVE CREMAZIE
+Square Saint-Louis, in Montréal
+
+[Text in the image]
+  CREMAZIE
+  1827 — 187[illegible]
+
+[Description] A black-and-white halftone photograph, framed by a thin ruled border, shows a monument in a park with bare trees and buildings in the background. A bronze bust of a bearded man stands on a tall stone pedestal bearing an inscription and dates, with foliage and other sculpted ornament below the bust. At the base reclines a bronze figure of a man in a long coat and leggings, holding a pole or staff, and an iron fence crosses the foreground. No printed caption and no hand-drawn coloured marking are visible.
+
+[Translator's notes]
+- "Square Saint-Louis" is kept as written because it is the name of the park.
+- The surname is printed "CREMAZIE" without an accent, both in the caption and on the monument, and is kept that way.
+- The description says "No printed caption ... visible", yet the page has a caption. The description was copied unchanged as instructed.

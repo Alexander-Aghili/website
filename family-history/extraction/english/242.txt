@@ -1,0 +1,23 @@
+Generation 8, Family No 101
+
+Jean Pelletier  and  Anne Langlois
+Married  Québec 8 Nov. 1649 [?]
+
+Husband
+  Baptized France 12 June 1627
+  Father: Guillaume
+  Mother:
+  Buried Riv. Ouelle [Rivière-Ouelle] 25 Feb. 1698
+  See 9-201
+
+Wife
+  Baptized Qué. [Québec] 2 Sept. 1637
+  Father: Noël
+  Mother: Frse. [Françoise] Grenier
+  Buried Riv. Ouelle [Rivière-Ouelle] 17 March 1704
+  See 9-202
+
+Child  Charles  see 7-51
+
+[Translator's notes]
+- The husband's line 'M-' was an untranslated French code with nothing after it. It comes right after 'Father:', in the same place where the wife's section has 'Mother:', so it was read as 'M[ère]' (Mother) and rendered as an empty 'Mother:' line. If the volume uses 'M-' elsewhere for 'Mariage' (Married), change it to that.

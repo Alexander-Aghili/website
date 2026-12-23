@@ -1,0 +1,100 @@
+[map]  image: pictures/062_map.png
+
+LA FRANCE AVEC SES DÉPARTEMENTS.
+
+[Texte dans l'image]
+  Angleterre
+  Belgique
+  Allemagne
+  Pas de Calais
+  Nord
+  Somme
+  Seine Inf
+  Oise
+  Aisne
+  Ardenne
+  Manche
+  Calvados
+  Eure
+  Orne
+  Seine et Oise
+  Paris
+  Seine et Marne
+  Marne
+  Meuse
+  Meurthe et Moselle
+  Lorraine
+  Alsace
+  Finistere
+  Côtes du Nord
+  Morbihan
+  Ille et Vilaine
+  Mayenne
+  Sarthe
+  Eure et Loire
+  Loiret
+  Loir et Cher
+  Yonne
+  Aube
+  Haute Marne
+  Vosges
+  Haute Saone
+  Doubs
+  Côte d'or
+  Loire Inf
+  Maine et Loire
+  Indre et Loire
+  Cher
+  Nievre
+  Saone-et-Loire
+  Jura
+  Vendee
+  Deux Sevres
+  Vienne
+  Indre
+  Allier
+  Charente Inf
+  Charente
+  Hte Vienne
+  Creuse
+  Puy de Dôme
+  Loire
+  Rhone
+  Ain
+  Hte Savoie
+  Savoie
+  Isere
+  Gironde
+  Dordogne
+  Correze
+  Cantal
+  Haute Loire
+  Ardeche
+  Drome
+  Htes Alpes
+  Italie
+  Lot et Garonne
+  Lot
+  Aveyron
+  Lozere
+  Gard
+  Vaucluse
+  Basses Alpes
+  Alpes Maritimes
+  Landes
+  Gers
+  Tarn et Garonne
+  Tarn
+  Herault
+  Bouches du Rhone
+  Var
+  Basses Pyrenees
+  Hautes Pyrenees
+  Haute Garonne
+  Ariege
+  Aude
+  Pyrenees Orles
+  Espagne
+  Méditerranée
+
+[Description] A hand-lettered black ink map of France divided into departments, with parts of England, Belgium, Germany, Italy and Spain and the Mediterranean shown around it, all inside a ruled frame. Coastlines are drawn with several parallel wave lines, and a black dot marks Paris. The department of Charente, in the west-centre of the country, is outlined by hand in red. There is no printed caption.

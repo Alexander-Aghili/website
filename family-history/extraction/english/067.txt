@@ -1,0 +1,78 @@
+[map]  image: pictures/067_map.png
+
+[Text in the image]
+  FLEUVE SAINT-LAURENT [St. Lawrence River]
+  Anticosti
+  GASPÉ
+  Baie des Chaleurs
+  Baie de Miramichi
+  Québec
+  ACADIE CONTINENTALE [Continental Acadia]
+  (Maine)
+  (NOUVEAU BRUNSWICK)
+  Rivière St. Jean
+  Ste-Anne (Frédéricton)
+  R. [Rivière] Ste. Croix
+  R. [Rivière] Penobscot
+  R. [Rivière] Kennebec
+  Fort Pentagoet
+  Fort Pemquid
+  I. [Île] des Monts-Déserts
+  Richibouctou
+  Bouctouche
+  Shediac
+  R. [Rivière] Petitcodiac
+  Moncton
+  Gaspareau
+  Baie Verte
+  (Amherst) Beaubassin [?]
+  Beauséjour
+  Lawrence
+  ILE ST. JEAN (Ile du Prince-Edouard)
+  Tignish
+  Miscouche
+  Hâvre de Malpèque
+  Hâvre de Bédec (Summerside)
+  Port Lasoie (Charlottetown)
+  I. [Île] de la Madeleine
+  ILE ROYALE (Ile du Cap Breton)
+  Port Dauphin Ste. Anne
+  Baie des Espagnols (Sydney)
+  Louisbourg
+  Port Toulouse (St. Pierre)
+  I. [Île] Madame
+  Cap St. Louis (Cap St. Georges)
+  I. [Île] Pictou
+  Antigonish
+  Chédabouctou (Guysborough)
+  Canso
+  R. [Rivière] Ste-Marie
+  (Baie de Toutes Iles)
+  BAIE FRANÇAISE (Baie de Fundy)
+  Baie de Chignectou
+  Bassin des Mines
+  Cobéquid (Truro)
+  Pigiquid (Windsor)
+  Grand-Pré
+  Canning
+  Wolfville
+  Kentville
+  R. [Rivière] Port-Royal
+  Port-Royal (Annapolis)
+  Baie Ste. Marie
+  R. [Rivière] de l'Assomption
+  ACADIE PÉNINSULAIRE [Peninsular Acadia] (Nouvelle-Ecosse)
+  Chébouctou (Halifax)
+  La Hève (la Have)
+  Port Rossignol (Liverpool)
+  Cap Fourchu (Yarmouth)
+  Pobomkoup (Pubnico)
+  Cap Sable
+  OCÉAN ATLANTIQUE [Atlantic Ocean]
+  I. [Île] aux Sables
+
+[Description] A hand-lettered black-and-white map of Acadia and the surrounding region, extending from Québec and the Saint Lawrence River in the west to Ile Royale (Cape Breton) and the Atlantic Ocean in the east. Water areas are shaded with a fine dot screen, and many places carry both an older French name and a later name in parentheses. No deliberate hand-drawn coloured marking is evident; there is only a tiny reddish-brown speck near the label 'Baie Ste. Marie' and a thin line beneath 'Louisbourg', while the bluish and yellowish tints along the top edge appear to come from the photograph.
+
+[Translator's notes]
+- All map place names are kept exactly as lettered on the map; English glosses in square brackets are added only for the large generic labels and for the abbreviations 'R.' (Rivière, river) and 'I.' (Île, island).
+- 'Acadie continentale' (continental Acadia) designates the mainland part of old Acadia, roughly present-day New Brunswick and Maine; 'Acadie péninsulaire' (peninsular Acadia) designates the Nova Scotia peninsula.

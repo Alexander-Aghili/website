@@ -1,0 +1,106 @@
+[map]  image: pictures/062_map.png
+
+FRANCE WITH ITS DEPARTMENTS.
+
+[Text in the image]
+  Angleterre
+  Belgique
+  Allemagne
+  Pas de Calais
+  Nord
+  Somme
+  Seine Inf [Seine-Inférieure]
+  Oise
+  Aisne
+  Ardenne
+  Manche
+  Calvados
+  Eure
+  Orne
+  Seine et Oise
+  Paris
+  Seine et Marne
+  Marne
+  Meuse
+  Meurthe et Moselle
+  Lorraine
+  Alsace
+  Finistere
+  Côtes du Nord
+  Morbihan
+  Ille et Vilaine
+  Mayenne
+  Sarthe
+  Eure et Loire
+  Loiret
+  Loir et Cher
+  Yonne
+  Aube
+  Haute Marne
+  Vosges
+  Haute Saone
+  Doubs
+  Côte d'or
+  Loire Inf [Loire-Inférieure]
+  Maine et Loire
+  Indre et Loire
+  Cher
+  Nievre
+  Saone-et-Loire
+  Jura
+  Vendee
+  Deux Sevres
+  Vienne
+  Indre
+  Allier
+  Charente Inf [Charente-Inférieure]
+  Charente
+  Hte Vienne [Haute-Vienne]
+  Creuse
+  Puy de Dôme
+  Loire
+  Rhone
+  Ain
+  Hte Savoie [Haute-Savoie]
+  Savoie
+  Isere
+  Gironde
+  Dordogne
+  Correze
+  Cantal
+  Haute Loire
+  Ardeche
+  Drome
+  Htes Alpes [Hautes-Alpes]
+  Italie
+  Lot et Garonne
+  Lot
+  Aveyron
+  Lozere
+  Gard
+  Vaucluse
+  Basses Alpes
+  Alpes Maritimes
+  Landes
+  Gers
+  Tarn et Garonne
+  Tarn
+  Herault
+  Bouches du Rhone
+  Var
+  Basses Pyrenees
+  Hautes Pyrenees
+  Haute Garonne
+  Ariege
+  Aude
+  Pyrenees Orles [Pyrénées-Orientales]
+  Espagne
+  Méditerranée
+
+[Description] A hand-lettered black ink map of France divided into departments, with parts of England, Belgium, Germany, Italy and Spain and the Mediterranean shown around it, all inside a ruled frame. Coastlines are drawn with several parallel wave lines, and a black dot marks Paris. The department of Charente, in the west-centre of the country, is outlined by hand in red. There is no printed caption.
+
+[Translator's notes]
+- A 'département' is the main administrative division of France, created in 1790; the term is rendered as 'department'.
+- All map labels are kept exactly as lettered on the map, including missing accents and hyphens (e.g. 'Finistere', 'Eure et Loire', 'Pyrenees Orles').
+- The surrounding country labels mean: Angleterre = England, Belgique = Belgium, Allemagne = Germany, Italie = Italy, Espagne = Spain, Méditerranée = the Mediterranean Sea.
+- The description, copied unchanged as instructed, says there is no printed caption, although the page does carry the caption 'LA FRANCE AVEC SES DÉPARTEMENTS.'

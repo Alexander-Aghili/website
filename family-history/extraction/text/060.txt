@@ -1,0 +1,62 @@
+[map]  image: pictures/060_map.png
+
+LA FRANCE. (anciennes provinces).
+
+[Texte dans l'image]
+  Angleterre
+  Belgique
+  Allemagne
+  ARTOIS
+  Flandre
+  PICARDIE
+  Dieppe
+  Le Havre
+  Rouen
+  NORMANDIE
+  ILE DE FRANCE
+  BRIE
+  Paris
+  LORRAINE
+  ALSACE.
+  CHAMPAGNE
+  PERCHE
+  BEAUCE
+  Saint-Malo
+  BRETAGNE
+  MAINE
+  ORLEANAIS
+  ANJOU
+  TOURAINE
+  BERRY
+  NIVERNAIS
+  BOURGOGNE
+  FRANCHE-COMTÉ
+  POITOU
+  BOURBONNAIS
+  La Rochelle
+  AUNIS
+  SAINTONGE
+  ANGOUMOIS
+  MARCHE
+  LIMOUSIN
+  AUVERGNE
+  LYONNAIS
+  SAVOIE
+  PÉRIGORD
+  DAUPHINÉ
+  Italie
+  Bordeaux
+  GUYENNE
+  LANGUEDOC
+  [illisible]
+  NICE
+  PROVENCE
+  GASCOGNE
+  BEARN
+  [illisible]
+  FOIX
+  ROUSSILLON
+  Espagne
+  Méditerranée
+
+[Description] A hand-lettered outline map of France showing the boundaries and names of the historical provinces, with a few towns marked and the neighbouring countries and the Mediterranean labelled. The southern part of England appears at upper left, and the whole is enclosed in a ruled black frame. The province labelled ANGOUMOIS, in the west between Poitou, Saintonge, Périgord and Limousin, is outlined by hand in red.
