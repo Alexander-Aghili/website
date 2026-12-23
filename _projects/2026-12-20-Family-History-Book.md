@@ -8,7 +8,7 @@ category: History
 img: assets/img/Thumbnails/ThumbnailFamilyHistory.jpg
 giscus_comments: true
 external_links:
-  - label: "Family Viewer"
+  - label: "Family Tree"
     url: family-history/
 ---
 
