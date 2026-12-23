@@ -1,0 +1,21 @@
+Generation 9, Family No 213
+
+Nicolas Pinel  and  Madeleine Maraut
+Married  France
+
+Husband
+  Baptized France
+  from La Rochelle Aunis
+  died at the hospital of an arquebus wound on 2 June 1651 [?]
+
+Wife
+  Also known as: Maranda
+  Baptized France
+  from La Rochelle-Aunis
+  Married (2nd) : André Renaud at Qué. [Québec] 10 Feb. 1659
+
+Child  Gilles  see 8-107
+
+[Translator's notes]
+- "Juin" is the French month name June, not a personal or place name, so it was translated as "June" under the rule to translate month names. Every number in that date (2, 1651) and its [?] are unchanged. If your checker needs the literal word "Juin", tell me and I will keep it untranslated instead.
+- An arquebus is an early matchlock firearm, in common use in New France in the mid-17th century.

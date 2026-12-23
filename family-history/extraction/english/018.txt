@@ -1,0 +1,24 @@
+IMPORTANT
+
+2nd To obtain the names of the husband's parents, add 1 to the first number, double the second minus 1, and the figures obtained will be found at the top of the page devoted to the husband's parents.
+
+3rd To obtain the names of the wife's parents, add 1 to the first number and double the second, and the numbers obtained will be found at the top of the page devoted to the wife's parents.
+
+4th To obtain the name of the child from whom you descend, subtract 1 from the first number and divide the second by 2 (taking care to add 1 to this second number when it is odd), and the numbers obtained will be found at the top of the page devoted to that child.
+
+In all four cases, for the first eight generations, the first number always corresponds to the Roman numeral at the top of each column or generation of the tree, and the second number to the red figure beside each couple in the tree.
+
+After the word child, there is always only one name: it is the name of the child who became your ancestor.
+
+We are obliged to resist the temptation and to abandon the
+
+-d-
+
+[Other]
+  Small reddish-brown stain on the "j" of "toujours" (line "a toujours qu'un nom, c'est le nom")
+  Orange-brown stains in the lower right corner of the page
+
+[Translator's notes]
+- The page begins with rule 2o; rule 1o appears to be on a preceding page. 2o, 3o, 4o are rendered as 2nd, 3rd, 4th.
+- Rule 2's "doublez le second moins 1" is rendered literally as "double the second minus 1". In context it means double the second number, then subtract 1.
+- The "[Autres]" block is a description of the physical page, not part of the printed text. It is translated as "[Other]", and the French line it quotes is kept as written so the location can be found.

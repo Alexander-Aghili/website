@@ -1,0 +1,90 @@
+[map]  picture: pictures/041_map.png
+
+[Text in the picture]
+  BAIE S. PAUL
+  RIVIÈRE-OUELLE
+  I. aux Coudres
+  S. Louis de l'I. aux C.
+  STE-ANNE-DE LA POCATIÈRE
+  Petite Rivière S-François
+  S-ROCH-DES-AULNETS
+  STE-LOUISE
+  S. DAMASE
+  Fleuve S- Laurent [St. Lawrence River]
+  S. JEAN-PORT-JOLI
+  I. aux Grues
+  S. Antoine de l'I. aux Grues
+  L'ISLET
+  CAP S-IGNACE
+  S-CYRILLE
+  MONTMAGNY
+  S. FERÉOL
+  S. JOACHIM
+  STE ANNE DE BEAUPRÉ
+  CHATEAU-RICHER
+  L'ANGE-GARDIEN
+  Beauport
+  GIFFARD
+  CHARLES-BOURG
+  LORETTEVILLE
+  S. François
+  S. Famille
+  I. d'Orléans
+  S. Jean
+  S. Pierre
+  S. Laurent
+  Berthier
+  S. VALLIER
+  S. Michel
+  BEAUMONT
+  ST-PIERRE
+  ST-FRANÇOIS
+  LA DURANTAYE
+  S. RAPHAËL
+  N.D. du Rosaire
+  LAUZON
+  QUEBEC
+  LÉVIS
+  S. Charles
+  L'ANCIENNE LORETTE
+  STE-FOY
+  SILLERY
+  S. DAVID
+  S. ROMUALD
+  CAP ROUGE
+  ST-AUGUSTIN
+  S. NICOLAS
+  S. Jn. Chrisostôme
+  S. GERVAIS
+  S. PHILÉMON
+  S-FABIEN-DE-PANET
+  Honfleur
+  S. LAZARE
+  S. Anselme
+  Ste. CLAIRE
+  R. CHAUDIÈRE [Chaudière River]
+  S. ISIDORE
+  St. Gilles
+  Ste Marguerite
+  ST. BERNARD
+  STE MARIE
+  St. Edouard
+  STE-GERMAINE
+  ST. ELZÉAR
+  St. Sylvestre
+  S. JOSEPH
+  BEAUCEVILLE
+  S-PROSPER
+  S. GEORGES
+  R. du LOUP [Rivière du Loup]
+  THETFORD-MINES
+  S. BENOIT
+  S. Ephrem
+  DISRAËLI
+  Lambton
+
+[Description] A hand-drawn and hand-lettered map of the Quebec City region, showing the St. Lawrence River (shaded) with its islands, the south shore, and the Chaudière River valley down to the area of Lambton and Disraëli. Parishes and towns are marked by small circles, rivers by solid lines, and a dashed line, apparently a boundary, runs down the right-hand side. A very small greenish pen-like mark is visible at the eastern shore of the Île d'Orléans, just above the label "S. Jean"; no other hand-drawn coloured marking is evident. The bluish and greenish tints in the river and along the left edge appear to come from the photograph.
+
+[Translator's notes]
+- On the map, "S.", "S-" and "St." abbreviate Saint, "Ste" abbreviates Sainte, "I." abbreviates Île (island), "N.D." abbreviates Notre-Dame and "R." abbreviates Rivière (river). All place names are left exactly as lettered, including the map's own spellings such as "S. Jn. Chrisostôme" and "CHARLES-BOURG".
+- "R. du LOUP" here is the river of that name in the Beauce (a tributary of the Chaudière), not the town of Rivière-du-Loup further down the St. Lawrence.

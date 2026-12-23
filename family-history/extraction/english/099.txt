@@ -1,0 +1,161 @@
+[map]  image: pictures/099_map.png
+
+[Text in the image]
+  S-MICHEL-DES-SAINTS
+  S-Zénon
+  SHAWINIGAN FALLS
+  S.Paulin
+  S.LÉON
+  Ste URSULE
+  Yamachiche
+  LOUISEVILLE
+  MASKINONGÉ
+  S.BARTHELEMY
+  Lac Saint-Pierre [Lake Saint-Pierre]
+  S.Donat
+  S.GABRIEL
+  S.FELIX-DE-VALOIS
+  S.Norbert
+  S.CUTHBERT
+  S.-Alphonse
+  Ste Mélanie
+  STE.ÉLISABETH
+  BERTHIER
+  SOREL
+  S-Francois du-Lac
+  S. AMBROISE
+  JOLIETTE
+  RAWDON
+  S.THOMAS
+  LANORAIE
+  Yamaska
+  S-DAVID
+  STE.VICTOIRE
+  S-Guillaume
+  Val-Morin
+  STE.JULIENNE
+  S-JACQUES-DE-L'ACHIGAN
+  L'ÉPIPHANIE
+  S.ROCH
+  Lavaltrie
+  S.Ours
+  St. HippoLYTE
+  S.ESPRIT
+  S-LIN
+  S.Sulpice
+  Contrecoeur
+  MASCOUCHE
+  L'ASSomption
+  Lachenaie
+  Repentigny
+  Verchères
+  S-Antoine
+  S-Denis
+  S.HÛgues
+  S.JUDE
+  S.BARNABÉ
+  LAPRÉSENTATION
+  S.MARC
+  S.Charles
+  S. SIMON
+  ST. HYACINTHE
+  Ste.ROSALIE
+  S-JÉRÔME
+  STE ANNE DES-PLAINES
+  S-COLOMBAN
+  S-Janvier
+  Ste.Therese
+  TERREBONNE
+  BOUT-DE-L'ILE
+  VARENNES
+  Ste.Scholastique
+  S-AUgUSTIN
+  S-EUSTAChe
+  Ste Rose
+  S.FRS.DE SALES
+  S.VINCENT-DE-PAUL
+  R.DES-PRAIRIES
+  Pte AUX TREMBLES
+  BOUCHERVILLE
+  LONGUEUIL
+  Ste JULIE
+  ILE-JÉSUS
+  S.MARTIN
+  Sault-au-Récollet
+  S.LAURENT
+  BÉLOEIL
+  S.HILAIRE
+  S.DOMINIQUE
+  S.BRUNO
+  S.DAMASE
+  S.JEAN-BTE. de ROUVILLE
+  S-Pie
+  S.HERMAS
+  S-ANDRÉ
+  S.Placide
+  S.Benoit
+  Ste Dorothée
+  MONTRÉAL
+  Rigaud
+  OKa
+  I.BIZARD
+  Ste Geneviève
+  LACHINE
+  VERDUN
+  S.Mathias
+  CHAMBLY
+  MARIEVILLE
+  Ste CÉCILE
+  S-Césaire
+  GRANBY
+  [illegible]MARTHE [?]
+  STE.ANNE
+  POINTE-CLAIRE
+  CAUGHNAWAGA
+  CHATEAUGUAY
+  LAPRAIRIE
+  VAUDREUIL
+  I.Perrot
+  Lac Saint-Louis [Lake Saint-Louis]
+  S.Clet
+  S.CONSTANT
+  St PHILIPPE
+  S.LUC
+  S.GRÉGOIRE
+  STE BRIGIDE
+  LES CÈDRES
+  BEAUHARNOIS
+  Ste PHILOMÈNE
+  L'ACADIE
+  Iberville
+  FARNHAM
+  Coteau-du-Lac
+  S.TIMOTHÉ
+  S.JACQUES
+  VALLEYFIELD
+  Ste MARTINE
+  S.RÉMI
+  S.EDOUARD
+  S.Alexandre
+  S.LOUIS-DE-GONZAGUE
+  S.Valentin
+  R.RICHELIEU [Richelieu River]
+  N.D. de StanDBRIDGE
+  Henryville
+  S.Ignace
+  DUNHAM
+  NAPierville
+  [illegible]ANICET [?]
+  Ormstown
+  S.ChrisostomE
+  Hemmingford
+  Lacolle
+  Rouses Pt.
+  Champlain
+  Chazy
+  S.ANICET
+
+[Description] A hand-lettered black-ink map of the Montréal region of Québec, showing towns and parishes as small circles with their names, along with rivers, lakes and islands filled with a light stipple. It extends from S-MICHEL-DES-SAINTS and SHAWINIGAN FALLS in the north to a dashed line in the south, with Rouses Pt., Champlain and Chazy below that line. The map is enclosed by a ruled border at the top, right and bottom, and some labels are cut off at the left and right edges. No hand-drawn coloured marking is visible; there is only a small isolated black ink mark to the left of and above S.HÛgues.
+
+[Translator's notes]
+- All map labels are place names and are kept exactly as lettered, including irregular capitalisation and the abbreviations "S.", "S-", "St" (Saint) and "Ste" (Sainte).

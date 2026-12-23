@@ -1,0 +1,46 @@
+Yvonne
+Jeanne { twins
+Germaine, deceased
+[separator line]
+Marie Louise married to Félix Laurin
+in Québec - died without children -
+[separator line]
+Gustave married to Marie Louise Bouret
+Jacqueline, civil employee -
+" married Québec to Alphonse Roy
+Sept. 42 [?]
+Rose Anna died at the Convent of Ste
+Anne de Lapocatière at the age of
+[separator line]
+Léonce Married to
+in Waterville -
+died without children -
+[separator line]
+Joseph, priest -
+[separator line]
+Albert Physician married to Antonia
+Philbert f. [?]
+Françoise married to Gérard Bennett Oct. 40 [?]
+daughters { Charlotte married to David Simard Sept. 41 [?]
+[separator line]
+
+[Other]
+  Main text in dark blue ink.
+  Black or darker ink, apparently added later: the line "" married Québec to Alphonse Roy / Sept. 42", the end of the lines for Françoise and Charlotte (husbands' names and dates), the word "daughters" and the heavy strokes.
+  A brace to the right of "Yvonne" and "Jeanne" links them to the word "twins".
+  A heavy oblique black stroke under "Gustave" runs down toward "Jacqueline"; another heavy black stroke is under "married to Marie". They appear to link Jacqueline to Gustave's line.
+  A ditto mark (") precedes "married Québec", under "Jacqueline".
+  "Roy" is written at the right edge of the page, slightly above the line; "Sept. 42" is written under "Alphonse".
+  A heavy angled black stroke, to the right of "Philbert", runs down toward Françoise's line.
+  A brace on the left joins "Françoise" and "Charlotte"; the word "daughters" is written diagonally in the left margin, in heavy black strokes.
+  A very faint pencil circle surrounds "priest".
+  After "at the age of", the age is not filled in.
+  After "Léonce Married to", the spouse's name is not filled in; the next line begins with a second "in".
+  Writing from the reverse side shows through backwards across the whole page, especially in blue ink at the level of "died without children"; it is not transcribed.
+
+[Translator's notes]
+- 'Marié', 'Médecin' and 'Couvent' are ordinary French words, not personal or place names, so under the rules they are translated: 'Marié' = 'Married' (capitalised as in the original), 'Médecin' = 'Physician', 'Couvent' = 'Convent'. They were not kept in French because the rules forbid leaving common words untranslated or repeating French words in parentheses. If you want them kept in French anyway, please confirm.
+- 'Couvent de Ste Anne de Lapocatière' is probably the convent school of the Sisters at Sainte-Anne-de-la-Pocatière (Kamouraska county). The place name is kept exactly as written.
+- 'à Québec' / 'mariée Québec' could mean either Québec City or the province; the original does not say which.
+- 'f.' after 'Philbert' is kept as written. Its meaning is uncertain, so it is not expanded.
+- The French 'à' after 'Léonce Marié à' and before 'Waterville' is translated 'to' and 'in' according to context; the spouse's name is left blank in the original.
