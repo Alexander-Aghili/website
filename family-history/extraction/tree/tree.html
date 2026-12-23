@@ -1579,7 +1579,7 @@ $('panel').addEventListener('click',e=>{const a=e.target.closest('[data-album]')
 function openAlbumPage(n){if(BOOK=='dumas'){location.href='?book=bennett#album-'+n;return}
   document.querySelector('#tabs [data-v="album"]').click();setTimeout(()=>{const s=$('album-'+n);if(s)s.scrollIntoView({behavior:'smooth'})},60)}
 // ---------- the book switch ----------
-(function(){const b=$('book');b.value=BOOK;$('title').textContent=BOOK=='bennett'?'Bennett Family Album':BOOK=='dumas'?'Dumas Family Tree':'Dumas and Bennett Family Tree';
+(function(){const b=$('book');b.value=BOOK;$('title').textContent=BOOK=='bennett'?'Bennett family album':BOOK=='dumas'?'Dumas family tree':'Dumas and Bennett family tree';
   b.onchange=()=>{const v=b.value;location.search=v=='all'?'':'?book='+v};
   const hide=BOOK=='bennett'?['sea','online','cousins','orig']:BOOK=='dumas'?['album']:[];
   for(const v of hide){const t=document.querySelector(`#tabs [data-v="${v}"]`);if(t)t.style.display='none'}
